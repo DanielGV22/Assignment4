@@ -1,0 +1,32 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ffd17d64dfe19ab408e0663ae64ceb3f, type: 3}
+  m_Name: Language_Default
+  m_EditorClassIdentifier: Assembly-CSharp::LanguageData
+  currentLanguage: 0
+  locEntries:
+  - key: CARD_FIREBALL_NAME
+    en: Fireball
+    fr: 
+    sp: 
+  - key: CARD_FIREBALL_DESC
+    en: Deal 5 fire damage to an enemy
+    fr: 
+    sp: 
+  - key: CARD_SHIELD_NAME
+    en: Shield
+    fr: 
+    sp: 
+  - key: CARD_SHIELD_DESC
+    en: Blocks 3 damage
+    fr: 
+    sp: 
